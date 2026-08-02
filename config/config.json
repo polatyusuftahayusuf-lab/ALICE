@@ -1,0 +1,57 @@
+{
+  "app": {
+    "name": "ALICE",
+    "environment": "development",
+    "debug": true
+  },
+  "ai": {
+    "default_provider": "gemini",
+    "providers": {
+      "openai": {
+        "enabled": false,
+        "model": "gpt-4o-mini",
+        "api_key_env": "OPENAI_API_KEY",
+        "base_url": "https://api.openai.com/v1"
+      },
+      "gemini": {
+        "enabled": true,
+        "model": "gemini-flash",
+        "api_key_env": "GEMINI_API_KEY"
+      },
+      "openrouter": {
+        "enabled": false,
+        "model": "openai/gpt-4o-mini",
+        "api_key_env": "OPENROUTER_API_KEY",
+        "base_url": "https://openrouter.ai/api/v1"
+      },
+      "local": {
+        "enabled": true,
+        "model": "local-model",
+        "base_url": "http://localhost:11434"
+      }
+    }
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "database/alice.log"
+  },
+  "security": {
+    "require_confirmation": true,
+    "allow_shell_execution": false
+  },
+  "memory": {
+    "backend": "in_memory"
+  },
+  "voice": {
+    "enabled": false,
+    "stt_provider": "local",
+    "tts_provider": "local"
+  },
+  "applications": {
+    "vscode": "code",
+    "vs code": "code",
+    "steam": "steam",
+    "firefox": "firefox",
+    "browser": "brave"
+  }
+}
