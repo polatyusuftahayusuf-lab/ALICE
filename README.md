@@ -11,7 +11,7 @@ Bu ilk sürüm bilinçli olarak küçük tutulmuştur: terminalden başlar, conf
 | v0.1 | İlk yayın: terminal girişi, config, logging, genişletilebilir core servisler |
 | v0.2 | Skill sistemi — `SkillManager` otomatik keşif ve yükleme |
 | v0.3 | Kalıcı hafıza — SQLite tabanlı `MemoryManager` |
-| v0.4 | AI Router — çoklu sağlayıcı yönetimi ve fallback |
+| v0.4 | AI Router — çoklu sağlayıcı + fallback |
 | v0.5 | IntentParser & CommandRouter — komut anlama ve yönlendirme |
 | v0.6 | Voice pipeline — STT/TTS (varsayılan kapalı, güvenli) |
 | v0.7 | SystemSkill — güvenli Linux sistem bilgisi ve whitelist uygulama açma |
